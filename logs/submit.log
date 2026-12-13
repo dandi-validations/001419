@@ -1,0 +1,298 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T04:40:35+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T04:40:35+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001419 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001419 --output ./derivatives bash './code/run.sh' '.' '001419' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001419/draft/dandiset.yaml?versionId=Onc.U0p3K5bHhQ8RPPAtxSB.21Klp_jG'"...
+2026-12-13T04:40:35+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001419 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK190207A/sub-AK190207A_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK190207A/sub-AK190207A_ses-clicks2_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK190207A/sub-AK190207A_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK190207A/sub-AK190207A_ses-tones2_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK190207C/sub-AK190207C_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK190208/sub-AK190208_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK190207C/sub-AK190207C_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK190208/sub-AK190208_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK190502A/sub-AK190502A_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK190502A/sub-AK190502A_ses-clicks2_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK190502A/sub-AK190502A_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK190502A/sub-AK190502A_ses-tones2_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK190502B/sub-AK190502B_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK190502B/sub-AK190502B_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK190506/sub-AK190506_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK190506/sub-AK190506_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK190508/sub-AK190508_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK210825B/sub-AK210825B_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK210826/sub-AK210826_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK210826/sub-AK210826_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK211103B/sub-AK211103B_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK190508/sub-AK190508_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK211103B/sub-AK211103B_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK210825B/sub-AK210825B_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK211117/sub-AK211117_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK211117/sub-AK211117_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK211222/sub-AK211222_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK211222/sub-AK211222_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK220630/sub-AK220630_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK220630/sub-AK220630_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK221130/sub-AK221130_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK230127/sub-AK230127_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK221130/sub-AK221130_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK230127/sub-AK230127_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK230201/sub-AK230201_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-AK230201/sub-AK230201_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK190525/sub-HK190525_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK190525/sub-HK190525_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK190624/sub-HK190624_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK190624/sub-HK190624_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK190625/sub-HK190625_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK190625/sub-HK190625_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK210212/sub-HK210212_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK210212/sub-HK210212_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK220729/sub-HK220729_ses-clicks2_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK220729/sub-HK220729_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK220729/sub-HK220729_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK230224/sub-HK230224_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK220729/sub-HK220729_ses-tones2_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK220816/sub-HK220816_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK230225/sub-HK230225_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK230225/sub-HK230225_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK220816/sub-HK220816_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK230405/sub-HK230405_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK230405/sub-HK230405_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK230224/sub-HK230224_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK230724/sub-HK230724_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK230724/sub-HK230724_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK230902/sub-HK230902_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK230904/sub-HK230904_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK230902/sub-HK230902_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK230904/sub-HK230904_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK230916/sub-HK230916_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK230916/sub-HK230916_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK231121/sub-HK231121_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK231121/sub-HK231121_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK231122/sub-HK231122_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK231122/sub-HK231122_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK231207/sub-HK231207_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK231207/sub-HK231207_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO220727B/sub-KO220727B_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO220727B/sub-KO220727B_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO220804B/sub-KO220804B_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO220804B/sub-KO220804B_ses-clicks2_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO220804B/sub-KO220804B_ses-tones2_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO220804B/sub-KO220804B_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO230215/sub-KO230215_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO230406/sub-KO230406_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO230215/sub-KO230215_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO230406/sub-KO230406_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO230827B/sub-KO230827B_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO230827B/sub-KO230827B_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO230421B/sub-KO230421B_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO230421B/sub-KO230421B_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO230828/sub-KO230828_ses-clicks2_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO230828/sub-KO230828_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO230828/sub-KO230828_ses-tones2_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO230910/sub-KO230910_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO230828/sub-KO230828_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO230910/sub-KO230910_ses-clicks2_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO230910/sub-KO230910_ses-tones2_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-KO230910/sub-KO230910_ses-tones1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK190220/sub-HK190220_ses-clicks1_ecephys+image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001419/sub-HK190220/sub-HK190220_ses-tones1_ecephys+image.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 94)
+Registered 94 of 94 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001419 (--missing-file-content=stream, -J 8) ===
+2026-12-13 04:40:42,808 [    INFO] Validating 94 files
+2026-12-13 04:40:52,831 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:40:52,859 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:40:53,606 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:40:53,626 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:40:53,691 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:40:53,762 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:40:54,011 [    INFO] [1/94] sub-HK220729/sub-HK220729_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:40:54,013 [    INFO] [2/94] sub-HK220729/sub-HK220729_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:40:54,141 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:40:54,383 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:40:54,657 [    INFO] [3/94] sub-HK220729/sub-HK220729_ses-clicks2_ecephys+image.nwb: 12 issues
+2026-12-13 04:40:54,748 [    INFO] [4/94] sub-HK230225/sub-HK230225_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:40:54,756 [    INFO] [5/94] sub-HK220729/sub-HK220729_ses-tones2_ecephys+image.nwb: 12 issues
+2026-12-13 04:40:54,908 [    INFO] [6/94] sub-HK230225/sub-HK230225_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:40:55,185 [    INFO] [7/94] sub-HK230902/sub-HK230902_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:40:55,467 [    INFO] [8/94] sub-HK230902/sub-HK230902_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:40:57,205 [    INFO] [9/94] sub-KO230828/sub-KO230828_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:40:57,253 [    INFO] [10/94] sub-KO230828/sub-KO230828_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:40:57,679 [    INFO] [11/94] sub-KO230828/sub-KO230828_ses-tones2_ecephys+image.nwb: 12 issues
+2026-12-13 04:40:58,044 [    INFO] [12/94] sub-AK190502A/sub-AK190502A_ses-tones1_ecephys+image.nwb: 11 issues
+2026-12-13 04:40:58,124 [    INFO] [13/94] sub-AK190502A/sub-AK190502A_ses-clicks1_ecephys+image.nwb: 11 issues
+2026-12-13 04:40:58,129 [    INFO] [14/94] sub-KO230828/sub-KO230828_ses-clicks2_ecephys+image.nwb: 12 issues
+2026-12-13 04:40:58,221 [    INFO] [15/94] sub-AK190502A/sub-AK190502A_ses-tones2_ecephys+image.nwb: 11 issues
+2026-12-13 04:40:58,490 [    INFO] [16/94] sub-AK190502A/sub-AK190502A_ses-clicks2_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:00,057 [    INFO] [17/94] sub-AK210825B/sub-AK210825B_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:00,264 [    INFO] [18/94] sub-AK210825B/sub-AK210825B_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:00,558 [    INFO] [19/94] sub-AK221130/sub-AK221130_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:00,954 [    INFO] [20/94] sub-AK221130/sub-AK221130_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:01,360 [    INFO] [21/94] sub-HK230904/sub-HK230904_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:01,442 [    INFO] [22/94] sub-HK230224/sub-HK230224_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:01,536 [    INFO] [23/94] sub-HK230224/sub-HK230224_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:01,625 [    INFO] [24/94] sub-HK230904/sub-HK230904_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:03,295 [    INFO] [25/94] sub-KO220804B/sub-KO220804B_ses-clicks2_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:03,436 [    INFO] [26/94] sub-KO220804B/sub-KO220804B_ses-tones2_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:03,663 [    INFO] [27/94] sub-KO220804B/sub-KO220804B_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:04,016 [    INFO] [28/94] sub-KO220804B/sub-KO220804B_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:04,671 [    INFO] [29/94] sub-KO230827B/sub-KO230827B_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:04,878 [    INFO] [30/94] sub-KO230827B/sub-KO230827B_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:04,989 [    INFO] [31/94] sub-KO230215/sub-KO230215_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:05,021 [    INFO] [32/94] sub-KO230215/sub-KO230215_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:06,436 [    INFO] [33/94] sub-KO230421B/sub-KO230421B_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:06,786 [    INFO] [34/94] sub-HK230916/sub-HK230916_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:06,831 [    INFO] [35/94] sub-KO230421B/sub-KO230421B_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:07,070 [    INFO] [36/94] sub-HK230916/sub-HK230916_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:07,822 [    INFO] [37/94] sub-AK190508/sub-AK190508_ses-clicks1_ecephys+image.nwb: 11 issues
+2026-12-13 04:41:08,186 [    INFO] [38/94] sub-AK190508/sub-AK190508_ses-tones1_ecephys+image.nwb: 11 issues
+2026-12-13 04:41:08,433 [    INFO] [39/94] sub-HK190625/sub-HK190625_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:08,544 [    INFO] [40/94] sub-HK190625/sub-HK190625_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:09,535 [    INFO] [41/94] sub-HK230724/sub-HK230724_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:10,150 [    INFO] [42/94] sub-HK230724/sub-HK230724_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:10,174 [    INFO] [43/94] sub-HK190220/sub-HK190220_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:10,176 [    INFO] [44/94] sub-HK190220/sub-HK190220_ses-tones1_ecephys+image.nwb: 11 issues
+2026-12-13 04:41:10,760 [    INFO] [45/94] sub-HK220816/sub-HK220816_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:11,139 [    INFO] [46/94] sub-HK220816/sub-HK220816_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:11,538 [    INFO] [47/94] sub-HK210212/sub-HK210212_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:11,827 [    INFO] [48/94] sub-HK210212/sub-HK210212_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:12,595 [    INFO] [49/94] sub-AK230201/sub-AK230201_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:13,191 [    INFO] [50/94] sub-AK230201/sub-AK230201_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:13,259 [    INFO] [51/94] sub-AK211103B/sub-AK211103B_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:13,548 [    INFO] [52/94] sub-AK211103B/sub-AK211103B_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:13,806 [    INFO] [53/94] sub-AK190208/sub-AK190208_ses-clicks1_ecephys+image.nwb: 11 issues
+2026-12-13 04:41:14,227 [    INFO] [54/94] sub-AK190208/sub-AK190208_ses-tones1_ecephys+image.nwb: 11 issues
+2026-12-13 04:41:14,708 [    INFO] [55/94] sub-AK230127/sub-AK230127_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:14,828 [    INFO] [56/94] sub-AK230127/sub-AK230127_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:15,764 [    INFO] [57/94] sub-HK190624/sub-HK190624_ses-clicks1_ecephys+image.nwb: 11 issues
+2026-12-13 04:41:16,334 [    INFO] [58/94] sub-HK190624/sub-HK190624_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:16,428 [    INFO] [59/94] sub-KO230406/sub-KO230406_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:16,668 [    INFO] [60/94] sub-KO230406/sub-KO230406_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:16,938 [    INFO] [61/94] sub-AK211222/sub-AK211222_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:17,091 [    INFO] [62/94] sub-AK211222/sub-AK211222_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:17,918 [    INFO] [63/94] sub-HK231121/sub-HK231121_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:17,953 [    INFO] [64/94] sub-HK231121/sub-HK231121_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:19,007 [    INFO] [65/94] sub-KO230910/sub-KO230910_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:19,468 [    INFO] [66/94] sub-KO230910/sub-KO230910_ses-clicks2_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:19,631 [    INFO] [67/94] sub-KO230910/sub-KO230910_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:19,890 [    INFO] [68/94] sub-AK190207A/sub-AK190207A_ses-clicks2_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:20,135 [    INFO] [69/94] sub-KO230910/sub-KO230910_ses-tones2_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:20,368 [    INFO] [70/94] sub-AK190207A/sub-AK190207A_ses-tones2_ecephys+image.nwb: 11 issues
+2026-12-13 04:41:21,034 [    INFO] [71/94] sub-AK190207A/sub-AK190207A_ses-clicks1_ecephys+image.nwb: 11 issues
+2026-12-13 04:41:21,210 [    INFO] [72/94] sub-AK190207A/sub-AK190207A_ses-tones1_ecephys+image.nwb: 11 issues
+2026-12-13 04:41:22,026 [    INFO] [73/94] sub-KO220727B/sub-KO220727B_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:22,588 [    INFO] [74/94] sub-KO220727B/sub-KO220727B_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:22,591 [    INFO] [75/94] sub-HK230405/sub-HK230405_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:22,889 [    INFO] [76/94] sub-HK230405/sub-HK230405_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:23,239 [    INFO] [77/94] sub-AK210826/sub-AK210826_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:23,288 [    INFO] [78/94] sub-AK210826/sub-AK210826_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:24,148 [    INFO] [79/94] sub-AK220630/sub-AK220630_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:24,268 [    INFO] [80/94] sub-AK220630/sub-AK220630_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:24,922 [    INFO] [81/94] sub-AK211117/sub-AK211117_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:25,722 [    INFO] [82/94] sub-AK211117/sub-AK211117_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:25,730 [    INFO] [83/94] sub-HK231207/sub-HK231207_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:26,038 [    INFO] [84/94] sub-HK231207/sub-HK231207_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:26,211 [    INFO] [85/94] sub-AK190506/sub-AK190506_ses-clicks1_ecephys+image.nwb: 11 issues
+2026-12-13 04:41:26,611 [    INFO] [86/94] sub-AK190506/sub-AK190506_ses-tones1_ecephys+image.nwb: 11 issues
+2026-12-13 04:41:27,396 [    INFO] [87/94] sub-HK190525/sub-HK190525_ses-clicks1_ecephys+image.nwb: 11 issues
+2026-12-13 04:41:27,491 [    INFO] [88/94] sub-HK190525/sub-HK190525_ses-tones1_ecephys+image.nwb: 11 issues
+2026-12-13 04:41:28,102 [    INFO] [89/94] sub-AK190502B/sub-AK190502B_ses-tones1_ecephys+image.nwb: 11 issues
+2026-12-13 04:41:28,705 [    INFO] [90/94] sub-AK190502B/sub-AK190502B_ses-clicks1_ecephys+image.nwb: 11 issues
+2026-12-13 04:41:29,047 [    INFO] [91/94] sub-HK231122/sub-HK231122_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:29,126 [    INFO] [92/94] sub-HK231122/sub-HK231122_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-13 04:41:29,415 [    INFO] [93/94] sub-AK190207C/sub-AK190207C_ses-tones1_ecephys+image.nwb: 11 issues
+2026-12-13 04:41:29,577 [    INFO] [94/94] sub-AK190207C/sub-AK190207C_ses-clicks1_ecephys+image.nwb: 11 issues
+2026-12-13 04:41:30,822 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1202
+By severity:
+  ERROR: 188
+  WARNING: 920
+  INFO: 94
+By validator:
+  nwbinspector: 1108
+  dandi: 94
+By standard:
+  N/A: 1108
+  DANDI-LAYOUT: 94
+2026-12-13 04:41:30,823 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.40.40Z-3952.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-13 04:41:31,477 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.41.31Z-25794.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001419/001419/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001419/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T04:41:35+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001419 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001419 --output ./derivatives bash './code/run.sh' '.' '001419' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001419/draft/dandiset.yaml?versionId=Onc.U0p3K5bHhQ8RPPAtxSB.21Klp_jG'
+Log files location: ./logs/duct_
+Wall Clock Time: 60.039 sec
+Memory Peak Usage (RSS): 2.2 GB
+Memory Average Usage (RSS): 1.6 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 250.3 GB
+Memory Peak Percentage: 11.90%
+Memory Average Percentage: 8.67%
+CPU Peak Usage: 477.10%
+Average CPU Usage: 209.73%
+
