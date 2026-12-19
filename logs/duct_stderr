@@ -1,0 +1,127 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-19 13:00:31,019 [    INFO] Validating 94 files
+2026-12-19 13:00:41,889 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 13:00:42,185 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 13:00:42,216 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 13:00:42,321 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 13:00:42,333 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 13:00:42,400 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 13:00:42,406 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 13:00:42,471 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 13:00:43,354 [    INFO] [1/94] sub-HK230225/sub-HK230225_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:43,442 [    INFO] [2/94] sub-HK230225/sub-HK230225_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:43,665 [    INFO] [3/94] sub-AK190502A/sub-AK190502A_ses-clicks2_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:43,688 [    INFO] [4/94] sub-KO230421B/sub-KO230421B_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:43,697 [    INFO] [5/94] sub-AK190502A/sub-AK190502A_ses-tones1_ecephys+image.nwb: 11 issues
+2026-12-19 13:00:43,700 [    INFO] [6/94] sub-AK190502A/sub-AK190502A_ses-clicks1_ecephys+image.nwb: 11 issues
+2026-12-19 13:00:43,778 [    INFO] [7/94] sub-KO230421B/sub-KO230421B_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:43,844 [    INFO] [8/94] sub-AK190502A/sub-AK190502A_ses-tones2_ecephys+image.nwb: 11 issues
+2026-12-19 13:00:46,736 [    INFO] [9/94] sub-AK210826/sub-AK210826_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:47,065 [    INFO] [10/94] sub-AK210826/sub-AK210826_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:47,276 [    INFO] [11/94] sub-AK220630/sub-AK220630_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:47,559 [    INFO] [12/94] sub-AK230201/sub-AK230201_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:47,577 [    INFO] [13/94] sub-AK230201/sub-AK230201_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:47,714 [    INFO] [14/94] sub-AK220630/sub-AK220630_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:47,802 [    INFO] [15/94] sub-KO220804B/sub-KO220804B_ses-tones2_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:47,827 [    INFO] [16/94] sub-KO220804B/sub-KO220804B_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:50,504 [    INFO] [17/94] sub-KO220804B/sub-KO220804B_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:50,581 [    INFO] [18/94] sub-KO220804B/sub-KO220804B_ses-clicks2_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:51,015 [    INFO] [19/94] sub-AK190508/sub-AK190508_ses-tones1_ecephys+image.nwb: 11 issues
+2026-12-19 13:00:51,047 [    INFO] [20/94] sub-AK190508/sub-AK190508_ses-clicks1_ecephys+image.nwb: 11 issues
+2026-12-19 13:00:51,471 [    INFO] [21/94] sub-HK231122/sub-HK231122_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:51,661 [    INFO] [22/94] sub-HK231122/sub-HK231122_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:51,817 [    INFO] [23/94] sub-HK231207/sub-HK231207_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:51,855 [    INFO] [24/94] sub-HK231207/sub-HK231207_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:54,231 [    INFO] [25/94] sub-HK190625/sub-HK190625_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:54,499 [    INFO] [26/94] sub-HK190625/sub-HK190625_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:54,744 [    INFO] [27/94] sub-AK190207C/sub-AK190207C_ses-clicks1_ecephys+image.nwb: 11 issues
+2026-12-19 13:00:54,854 [    INFO] [28/94] sub-AK190207C/sub-AK190207C_ses-tones1_ecephys+image.nwb: 11 issues
+2026-12-19 13:00:55,085 [    INFO] [29/94] sub-HK220729/sub-HK220729_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:55,175 [    INFO] [30/94] sub-HK220729/sub-HK220729_ses-tones2_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:55,420 [    INFO] [31/94] sub-HK220729/sub-HK220729_ses-clicks2_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:55,526 [    INFO] [32/94] sub-HK220729/sub-HK220729_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:58,077 [    INFO] [33/94] sub-AK190207A/sub-AK190207A_ses-tones1_ecephys+image.nwb: 11 issues
+2026-12-19 13:00:58,261 [    INFO] [34/94] sub-AK190207A/sub-AK190207A_ses-clicks2_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:58,402 [    INFO] [35/94] sub-AK190207A/sub-AK190207A_ses-tones2_ecephys+image.nwb: 11 issues
+2026-12-19 13:00:58,595 [    INFO] [36/94] sub-AK190207A/sub-AK190207A_ses-clicks1_ecephys+image.nwb: 11 issues
+2026-12-19 13:00:58,691 [    INFO] [37/94] sub-HK231121/sub-HK231121_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:58,998 [    INFO] [38/94] sub-HK231121/sub-HK231121_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:59,063 [    INFO] [39/94] sub-HK210212/sub-HK210212_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:00:59,311 [    INFO] [40/94] sub-HK210212/sub-HK210212_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:01,673 [    INFO] [41/94] sub-AK210825B/sub-AK210825B_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:01,905 [    INFO] [42/94] sub-AK210825B/sub-AK210825B_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:02,078 [    INFO] [43/94] sub-HK230405/sub-HK230405_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:02,094 [    INFO] [44/94] sub-AK211222/sub-AK211222_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:02,368 [    INFO] [45/94] sub-HK230405/sub-HK230405_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:02,632 [    INFO] [46/94] sub-AK211222/sub-AK211222_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:02,848 [    INFO] [47/94] sub-KO230215/sub-KO230215_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:02,920 [    INFO] [48/94] sub-KO230215/sub-KO230215_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:05,395 [    INFO] [49/94] sub-KO230406/sub-KO230406_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:05,649 [    INFO] [50/94] sub-KO230406/sub-KO230406_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:05,782 [    INFO] [51/94] sub-HK230724/sub-HK230724_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:05,995 [    INFO] [52/94] sub-HK230724/sub-HK230724_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:06,275 [    INFO] [53/94] sub-KO230828/sub-KO230828_ses-tones2_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:06,605 [    INFO] [54/94] sub-KO230828/sub-KO230828_ses-clicks2_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:06,714 [    INFO] [55/94] sub-KO230828/sub-KO230828_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:06,819 [    INFO] [56/94] sub-KO230828/sub-KO230828_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:08,993 [    INFO] [57/94] sub-HK230224/sub-HK230224_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:09,397 [    INFO] [58/94] sub-AK190502B/sub-AK190502B_ses-clicks1_ecephys+image.nwb: 11 issues
+2026-12-19 13:01:09,681 [    INFO] [59/94] sub-AK190502B/sub-AK190502B_ses-tones1_ecephys+image.nwb: 11 issues
+2026-12-19 13:01:10,119 [    INFO] [60/94] sub-HK230904/sub-HK230904_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:10,247 [    INFO] [61/94] sub-HK230224/sub-HK230224_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:10,515 [    INFO] [62/94] sub-HK230904/sub-HK230904_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:10,588 [    INFO] [63/94] sub-HK230916/sub-HK230916_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:10,753 [    INFO] [64/94] sub-HK230916/sub-HK230916_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:12,610 [    INFO] [65/94] sub-AK230127/sub-AK230127_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:13,163 [    INFO] [66/94] sub-AK230127/sub-AK230127_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:14,261 [    INFO] [67/94] sub-HK190624/sub-HK190624_ses-clicks1_ecephys+image.nwb: 11 issues
+2026-12-19 13:01:14,299 [    INFO] [68/94] sub-HK190624/sub-HK190624_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:14,417 [    INFO] [69/94] sub-HK230902/sub-HK230902_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:14,614 [    INFO] [70/94] sub-AK190506/sub-AK190506_ses-clicks1_ecephys+image.nwb: 11 issues
+2026-12-19 13:01:14,671 [    INFO] [71/94] sub-HK230902/sub-HK230902_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:14,827 [    INFO] [72/94] sub-AK190506/sub-AK190506_ses-tones1_ecephys+image.nwb: 11 issues
+2026-12-19 13:01:16,450 [    INFO] [73/94] sub-AK211103B/sub-AK211103B_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:17,090 [    INFO] [74/94] sub-AK211103B/sub-AK211103B_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:18,143 [    INFO] [75/94] sub-HK190525/sub-HK190525_ses-clicks1_ecephys+image.nwb: 11 issues
+2026-12-19 13:01:18,428 [    INFO] [76/94] sub-HK190220/sub-HK190220_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:18,504 [    INFO] [77/94] sub-HK190525/sub-HK190525_ses-tones1_ecephys+image.nwb: 11 issues
+2026-12-19 13:01:18,633 [    INFO] [78/94] sub-AK221130/sub-AK221130_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:18,637 [    INFO] [79/94] sub-AK221130/sub-AK221130_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:18,691 [    INFO] [80/94] sub-HK190220/sub-HK190220_ses-tones1_ecephys+image.nwb: 11 issues
+2026-12-19 13:01:20,184 [    INFO] [81/94] sub-KO220727B/sub-KO220727B_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:20,778 [    INFO] [82/94] sub-KO220727B/sub-KO220727B_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:22,058 [    INFO] [83/94] sub-KO230827B/sub-KO230827B_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:22,510 [    INFO] [84/94] sub-AK190208/sub-AK190208_ses-clicks1_ecephys+image.nwb: 11 issues
+2026-12-19 13:01:22,554 [    INFO] [85/94] sub-HK220816/sub-HK220816_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:22,675 [    INFO] [86/94] sub-HK220816/sub-HK220816_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:22,692 [    INFO] [87/94] sub-KO230827B/sub-KO230827B_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:22,763 [    INFO] [88/94] sub-AK190208/sub-AK190208_ses-tones1_ecephys+image.nwb: 11 issues
+2026-12-19 13:01:24,027 [    INFO] [89/94] sub-AK211117/sub-AK211117_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:24,500 [    INFO] [90/94] sub-AK211117/sub-AK211117_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:26,140 [    INFO] [91/94] sub-KO230910/sub-KO230910_ses-tones2_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:26,463 [    INFO] [92/94] sub-KO230910/sub-KO230910_ses-clicks2_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:26,491 [    INFO] [93/94] sub-KO230910/sub-KO230910_ses-tones1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:26,623 [    INFO] [94/94] sub-KO230910/sub-KO230910_ses-clicks1_ecephys+image.nwb: 12 issues
+2026-12-19 13:01:27,472 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1202
+By severity:
+  ERROR: 188
+  WARNING: 920
+  INFO: 94
+By validator:
+  nwbinspector: 1108
+  dandi: 94
+By standard:
+  N/A: 1108
+  DANDI-LAYOUT: 94
+2026-12-19 13:01:27,473 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-13.00.28Z-3847.log
+2026-12-19 13:01:28,078 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-13.01.28Z-25698.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
